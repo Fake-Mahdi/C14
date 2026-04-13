@@ -1,1 +1,1 @@
-feature step 2: implement core logic
+feature step 3: finalize improvements
